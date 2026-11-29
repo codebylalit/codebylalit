@@ -69,6 +69,24 @@ An invoicing platform designed for freelancers and small businesses.
 
 **Tech:** React, TypeScript, Supabase, Razorpay, jsPDF, Resend, Tailwind CSS.
 
+
+### 🎬 [Vidzi AI](https://shortpilot.pages.dev/)
+**AI-Powered Short-Form Video Generation & Publishing Platform**
+
+An automated content creation platform that helps creators generate, schedule, and publish YouTube Shorts and Instagram Reels through an AI-powered workflow.
+
+- 24/7 background scheduler with timezone-aware publishing.
+- AI-powered scriptwriting using Google Gemini.
+- Multi-model video generation with Google Veo, Fal.ai Wan and LTX-Video.
+- Automated captions, titles, descriptions and hashtags.
+- YouTube OAuth 2.0 integration and direct video publishing.
+- Real-time generation progress using Server-Sent Events (SSE).
+- Multi-tenant Supabase architecture with PostgreSQL and Row Level Security.
+- Cloudflare Workers deployment support.
+
+**Tech:** React 19, TypeScript, Tailwind CSS, Node.js, Express.js, Supabase, Cloudflare Workers, Google Gemini, Google Veo, Fal.ai.
+
+
 ### ✈️ [FlightClaims](https://flightclaims.vercel.app/)
 **Automated Flight Compensation & Passenger Rights Platform**
 
