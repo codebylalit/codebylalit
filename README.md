@@ -69,6 +69,21 @@ An invoicing platform designed for freelancers and small businesses.
 
 **Tech:** React, TypeScript, Supabase, Razorpay, jsPDF, Resend, Tailwind CSS.
 
+### ✈️ [FlightClaims](https://flightclaims.vercel.app/)
+**Automated Flight Compensation & Passenger Rights Platform**
+
+A full-stack platform that helps passengers understand their compensation rights and prepare claims when flights are delayed or cancelled.
+
+- Dual-jurisdiction assessment covering DGCA (India) and EU261 (Europe).
+- Compensation eligibility and entitlement calculations.
+- Google Gemini AI for document extraction and airline policy analysis.
+- WebMCP browser agent integration for flight status lookup.
+- Automated airline claim letters and dispute email drafts.
+- Interactive claim tracking and status workflows.
+
+**Tech:** React 19, TypeScript, Tailwind CSS, Express.js, Google Gemini API, WebMCP.
+
+
 ### 🎯 [PickRank](https://pickrank.lol/)
 **Interactive Sponsor Auction Platform**
 
