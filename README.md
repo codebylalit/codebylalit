@@ -26,7 +26,7 @@
 
 ## ⚡ About Me
 
-```typescript
+``typescript
 interface DeveloperProfile {
   name: string;
   role: string;
@@ -50,7 +50,7 @@ const lalit: DeveloperProfile = {
   learning: ["Cloudflare Workers & D1", "System Design", "Shaders & Canvas"],
   currentStatus: "🚀 Open for freelance engineering, high-impact contracts & product collabs"
 };
-```
+``
 
 ---
 
