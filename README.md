@@ -22,37 +22,15 @@
 <br/><br/><br/>
 
 
----
+---## ⚡ About Me
 
-## ⚡ About Me
-
-``typescript
-interface DeveloperProfile {
-  name: string;
-  role: string;
-  location: string;
-  coreStack: string[];
-  productFocus: string[];
-  learning: string[];
-  currentStatus: string;
-}
-
-const lalit: DeveloperProfile = {
-  name: "Lalit Namdev",
-  role: "Frontend Engineer & Micro-SaaS Builder",
-  location: "Ahmedabad, India 🇮🇳",
-  coreStack: ["React", "React Native", "TypeScript", "Next.js", "Tailwind CSS"],
-  productFocus: [
-    "AI-powered web & mobile applications",
-    "Micro-SaaS products from 0 to 1",
-    "Performant frontend architecture & smooth micro-interactions"
-  ],
-  learning: ["Cloudflare Workers & D1", "System Design", "Shaders & Canvas"],
-  currentStatus: "🚀 Open for freelance engineering, high-impact contracts & product collabs"
-};
-``
-
----
+- 👋 **Name:** Lalit Kumar
+- 💼 **Role:** Frontend & Product Engineer
+- 📍 **Location:** Ahmedabad, India 🇮🇳
+- 🛠️ **Core stack:** React, React Native, TypeScript, Next.js, Tailwind CSS
+- 🎯 **Focus:** Polished SaaS and AI products, from 0 to 1, with performant frontend architecture and smooth micro-interactions
+- 📚 **Learning:** Cloudflare Workers & D1, System Design, Shaders & Canvas
+- 🚀 **Status:** Open for freelance work, contracts, and product collabs---
 
 ## ✨ Featured Micro-SaaS & Product Bento
 
