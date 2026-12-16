@@ -25,7 +25,7 @@
     .day-box { animation: popIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards; opacity: 0; transform-box: fill-box; transform-origin: center; }
   </style>
   <rect width="100%" height="100%" class="outer-shell" />
-  <text x="35" y="24" class="sub-text">⚡ Live Contribution Activity (<tspan class="stat-val">702</tspan> contributions in 365 days)</text>
+  <text x="35" y="24" class="sub-text">⚡ Live Contribution Activity (<tspan class="stat-val">705</tspan> contributions in 365 days)</text>
   <text x="10" y="61" class="label-text">Mon</text>
   <text x="10" y="89" class="label-text">Wed</text>
   <text x="10" y="117" class="label-text">Fri</text>
@@ -240,7 +240,7 @@
   <rect x="441" y="108" width="11" height="11" rx="2.5" fill="#064e3b" class="day-box" style="animation-delay: 0.340s;" />
   <rect x="441" y="122" width="11" height="11" rx="2.5" fill="#047857" class="day-box" style="animation-delay: 0.350s;" />
   <rect x="455" y="38" width="11" height="11" rx="2.5" fill="#064e3b" class="day-box" style="animation-delay: 0.300s;" />
-  <rect x="455" y="52" width="11" height="11" rx="2.5" fill="#1e293b" class="day-box" style="animation-delay: 0.310s;" />
+  <rect x="455" y="52" width="11" height="11" rx="2.5" fill="#064e3b" class="day-box" style="animation-delay: 0.310s;" />
   <rect x="455" y="66" width="11" height="11" rx="2.5" fill="#1e293b" class="day-box" style="animation-delay: 0.320s;" />
   <rect x="455" y="80" width="11" height="11" rx="2.5" fill="#1e293b" class="day-box" style="animation-delay: 0.330s;" />
   <rect x="455" y="94" width="11" height="11" rx="2.5" fill="#047857" class="day-box" style="animation-delay: 0.340s;" />
